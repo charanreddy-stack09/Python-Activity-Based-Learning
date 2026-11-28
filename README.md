@@ -95,8 +95,3 @@ Python-Programming-Case-Studies/
 These 10 case studies helped develop practical programming knowledge and improve logical thinking by applying fundamental Python concepts to real-world scenarios.
 
 ---
-
-**Developed by:** Charan Reddy  
-**Roll Number:** 26000724  
-**Section:** 4  
-**Branch:** CSE
