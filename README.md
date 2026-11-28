@@ -3,7 +3,7 @@
 
 ## Student Details
 
-- **Name:** Charan Reddy
+- **Name:** Sanikommu Charan Reddy
 - **Roll Number:** 26000724
 - **Section:** 4
 - **Branch:** Computer Science and Engineering (CSE)
